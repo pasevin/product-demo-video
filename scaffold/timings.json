@@ -1,0 +1,14 @@
+{
+  "about": "Every pace and wait except beat holds, which come from the beat sheet or the voice clips. Edit here; no code change needed.",
+  "pointer": { "moveMs": 1000, "settleMs": 350, "afterClickMs": 900 },
+  "scroll": { "revealMs": 550, "landAt": 0.35 },
+  "typingMsPerChar": 120,
+  "landedHoldMs": 2000,
+  "titleCardMs": 2000,
+  "voiceBreathMs": 400,
+  "panelSlideMs": 400,
+  "focus": { "fadeMs": 300, "spotlightMs": 2000 },
+  "endCard": { "afterLineMs": 2000, "showMs": 3000, "fadeMs": 1000 },
+  "shots": { "settleMs": 600, "stillTimeoutMs": 5000 },
+  "timeoutsSeconds": { "pageReady": 30, "state": 60 }
+}

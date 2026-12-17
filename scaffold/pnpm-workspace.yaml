@@ -1,0 +1,4 @@
+# esbuild (under tsx) ships its platform binary as an optional dependency and
+# needs its install script only when that binary is missing.
+allowBuilds:
+  esbuild: false

@@ -1,0 +1,26 @@
+{
+  "name": "product-demo-video-scaffold",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "shots": "tsx src/main.ts --shots",
+    "record": "tsx src/main.ts --record",
+    "smoke": "tsx src/smoke.ts",
+    "voice": "tsx src/voice.ts",
+    "mix": "tsx src/mix.ts",
+    "frames": "tsx src/frames.ts",
+    "test": "tsx --test src/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "playwright": "1.62.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  }
+}

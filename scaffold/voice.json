@@ -1,0 +1,9 @@
+{
+  "about": "Optional voice generation through the ElevenLabs REST API. The voice id comes from ELEVENLABS_VOICE_ID and the key from the file named by ELEVENLABS_API_KEY_FILE. Settings are a starting point: stability somewhere around 0.15 to 0.5, then test by ear. Check the ElevenLabs docs for current model ids and the settings your model accepts.",
+  "modelId": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_192",
+  "voiceSettings": {
+    "stability": 0.35,
+    "similarity_boost": 0.75
+  }
+}
